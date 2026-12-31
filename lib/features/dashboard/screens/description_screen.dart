@@ -1,5 +1,4 @@
 import 'package:flutter/material.dart';
-
 import '../widgets/product_image_info_card.dart';
 import '../widgets/product_tab_bar.dart';
 import '../widgets/product_tags_row.dart';
